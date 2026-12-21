@@ -61,10 +61,10 @@
     "build-icons": "node scripts/build-icons.mjs"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.8",
     "@types/vscode": "1.95.0",
-    "@vscode/vsce": "^4.1.0",
-    "typescript": "^7.0.2",
+    "@vscode/vsce": "^4.1.1",
+    "typescript": "^7.1.2",
     "yaml": "^2.9.1"
   }
 }
